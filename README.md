@@ -1,2 +1,2 @@
 # Js-projects
-The Java Script projects I did to practice my logical skills
+A collection of 21 standalone vanilla JavaScript and HTML mini-projects—featuring an interactive e-commerce shopping cart alongside Password Strength Checker, Cinema Seat Reservation, Inventory Management System, and Pagination System—built to strengthen practical skills in DOM updates, user events, and browser-side state. Every project lives in its own folder with an HTML entry point and JavaScript logic, ready to open straight in any browser via index.html.   
