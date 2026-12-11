@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #b7b5e4;
+}
+
+.container {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+#timi {
+  margin-top: 5rem;
+  font-size: 1.8rem;
+}
+
+#times {
+  margin-top: 1rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+#count {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+.buttons {
+  margin-top: 2rem;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+#startBtn {
+  background-color: green;
+}
+
+#pauseBtn {
+  background-color: orange;
+}
+
+#resetBtn {
+  background-color: red;
+}

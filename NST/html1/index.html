@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexStoneTech | Custom software, IT consultancy and web portals</title>
+<meta name="description" content="NexStoneTech Ltd is a UK company that builds custom software and web portals and gives clear IT advice.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="NexStoneTech home"><!-- LOGO: replace with the client's logo -->NexStone<span>Tech</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#cost">Cost calculator</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Your business runs on workarounds. Let's build the system that replaces them.</h1>
+        <p class="lead">NexStoneTech builds custom software and web portals, and gives plain-English IT advice, so your team stops re-typing, chasing and guessing.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">Tell us what you need</a>
+          <a class="btn btn-ghost" href="#services">See how we help</a>
+        </div>
+        <p class="chips-label" id="chips-label">What are you trying to fix?</p>
+        <div class="chips" role="group" aria-labelledby="chips-label">
+          <button class="chip" type="button" data-need="replace" aria-pressed="false">Spreadsheets and manual work</button>
+          <button class="chip" type="button" data-need="advice" aria-pressed="false">IT advice</button>
+          <button class="chip" type="button" data-need="portal" aria-pressed="false">A customer or staff portal</button>
+          <button class="chip" type="button" data-need="unsure" aria-pressed="false">Not sure yet</button>
+        </div>
+        <p class="trust">UK registered company &middot; Company number 17512235</p>
+      </div>
+
+      <div class="ba" role="img" aria-label="Illustration: scattered tools such as spreadsheets and inboxes replaced by one system">
+        <div class="ba-col">
+          <h2>Today</h2>
+          <span class="tag">Spreadsheets</span>
+          <span class="tag">Shared inbox</span>
+          <span class="tag">Re-typing data</span>
+          <span class="tag">"Ask the one person who knows"</span>
+        </div>
+        <div class="ba-mid" aria-hidden="true">&rarr;</div>
+        <div class="ba-col ba-after">
+          <h2>With NexStoneTech</h2>
+          <div class="sys"><strong>One system</strong><small>Customers, orders, reports</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 class="reveal">Sound familiar?</h2>
+      <div class="cards three">
+        <article class="card reveal"><h3>Work gets typed in twice</h3><p>Orders in one place, invoices in another, and someone re-keys it all by hand.</p></article>
+        <article class="card reveal"><h3>Nobody sees the full picture</h3><p>The answers live in spreadsheets, inboxes and one person's head.</p></article>
+        <article class="card reveal"><h3>Off-the-shelf almost fits</h3><p>Almost. So your team spends its time working around the gaps.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="services">
+    <div class="wrap">
+      <h2 class="reveal">Three ways we help</h2>
+      <div class="cards three">
+        <article class="card service reveal">
+          <h3>Custom software</h3>
+          <p>Software built around how your team really works.</p>
+          <ul><li>Internal tools and automation</li><li>Replace spreadsheets and manual re-keying</li><li>Apps that connect to the tools you already use</li></ul>
+        </article>
+        <article class="card service reveal">
+          <h3>IT consultancy</h3>
+          <p>Clear advice before you spend money.</p>
+          <ul><li>Review what you have and what slows you down</li><li>Choose the right tools, in a sensible order</li><li>Plan upgrades and moves without guesswork</li></ul>
+        </article>
+        <article class="card service reveal">
+          <h3>Web portals</h3>
+          <p>One place to log in, for customers and staff.</p>
+          <ul><li>Customer and client portals</li><li>Bookings, requests and account areas</li><li>Dashboards and reporting</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cost">
+    <div class="wrap calc-wrap">
+      <div>
+        <h2 class="reveal">What do manual workarounds cost you?</h2>
+        <p class="lead">Enter your own numbers. We'll do the maths.</p>
+      </div>
+      <div class="calc reveal" id="calc">
+        <div class="field"><label for="c-people">People doing manual work</label><input id="c-people" type="number" min="0" value="3" inputmode="numeric"></div>
+        <div class="field"><label for="c-hours">Hours each, per week</label><input id="c-hours" type="number" min="0" value="4" inputmode="decimal"></div>
+        <div class="field"><label for="c-rate">Cost per hour (&pound;)</label><input id="c-rate" type="number" min="0" value="20" inputmode="decimal"></div>
+        <p class="result" aria-live="polite">About <strong id="c-result">&pound;12,480</strong> a year</p>
+        <p class="small">People &times; hours &times; cost per hour &times; 52 weeks. A rough guide from your own figures; the real number may differ. The starting values are examples, not real data.</p>
+        <a class="btn btn-primary" href="#contact">Talk about fixing it</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap">
+      <h2 class="reveal">How a project works</h2>
+      <ol class="steps">
+        <li class="reveal"><h3>Talk</h3><p>You describe the problem. We ask the questions that matter.</p></li>
+        <li class="reveal"><h3>Plan</h3><p>We agree what to build first, the scope and the timeline.</p></li>
+        <li class="reveal"><h3>Build</h3><p>We build in small steps and show you progress as we go.</p></li>
+        <li class="reveal"><h3>Launch</h3><p>We release it and make sure your team can use it.</p></li>
+        <li class="reveal"><h3>Support</h3><p>We stay available to fix, improve and extend it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <h2 class="reveal">Questions people ask first</h2>
+      <details class="reveal"><summary>I'm not sure what I need. Is that a problem?</summary><p>No. Most projects start with a problem, not a specification. Tell us what is slowing you down and we will help you shape it.</p></details>
+      <details class="reveal"><summary>How much will it cost?</summary><p>It depends on what you need. After a first conversation we aim to give you a clear estimate before anything is built. <span class="ph">[CONFIRM WITH CLIENT]</span></p></details>
+      <details class="reveal"><summary>How long does a project take?</summary><p>A small internal tool and a full portal are very different jobs. We agree a timeline with you before we start.</p></details>
+      <details class="reveal"><summary>Where are you based?</summary><p>We are a UK company registered in Manchester, England.</p></details>
+      <details class="reveal"><summary>What happens after I send the form?</summary><p><span class="ph">[CONFIRM REPLY TIME, e.g. "We reply within one working day"]</span></p></details>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Tell us what's slowing you down</h2>
+        <p class="lead">Two minutes is enough to start.</p>
+        <ul class="plain">
+          <li>Email: <span class="ph">[YOUR EMAIL]</span></li>
+          <li>Phone: <span class="ph">[YOUR PHONE]</span></li>
+          <li>Website: <span class="ph">[YOUR DOMAIN]</span></li>
+        </ul>
+      </div>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name"></div>
+        <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="message">What do you need help with?</label><textarea id="message" rows="5"></textarea></div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>NEXSTONETECH LTD</strong> &middot; Registered in England and Wales &middot; Company number 17512235</p>
+    <p>Registered office: 18a Gawsworth Avenue, Manchester, M20 5NF, England</p>
+    <p><a href="#">Privacy policy</a> &middot; <a href="#">Terms</a> <span class="ph">[ADD REAL PAGES BEFORE LAUNCH]</span></p>
+  </div>
+</footer>
+
+<a class="btn btn-primary sticky-cta" href="#contact">Tell us what you need</a>
+</body>
+</html>
